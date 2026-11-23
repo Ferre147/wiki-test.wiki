@@ -6,4 +6,4 @@
 
 ## LINK 2
 [[Homepage|Home]]  
-[[E#Vanoss-saying]]  
+[[E|Vanoss-saying]]  
