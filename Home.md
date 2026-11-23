@@ -1,1 +1,1 @@
-Welcome to the wiki-test wiki!
+# OH MY  GOD THEY KILLED KENNY! YOU BASTARDS!
